@@ -1,0 +1,668 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xml:lang="en-US" lang="en-US" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506" height="86" viewBox="211 334 506 86">
+<title>RaiDrive - Settings - Proxy</title><style>@font-face{font-family:"RaiDrive Roboto";font-weight:400;font-style:italic;src:url(data:font/woff2;base64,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) format("woff2");}@font-face{font-family:"RaiDrive Roboto";font-weight:400;font-style:normal;src:url(data:font/woff2;base64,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) format("woff2");}@font-face{font-family:"RaiDrive Roboto";font-weight:700;font-style:normal;src:url(data:font/woff2;base64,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) format("woff2");}</style>
+<clipPath id="crop"><rect x="211" y="350" width="506" height="70"/></clipPath>
+<rect x="-10000.0" y="-10000.0" width="20000.0" height="20000.0" fill="#ffffff" /><g clip-path="url(#crop)">
+<path d="M0,0L729.3333333333334,0 729.3333333333334,626 0,626z" fill-rule="evenodd" fill="#252525"/>
+<g transform="translate(0.5 0.5)">
+<path d="M0,0L728.3333333333334,0 728.3333333333334,30 0,30z" fill-rule="evenodd" fill="#0078d7" fill-opacity="0.8"/>
+</g>
+<g transform="translate(0 0.6667)">
+</g>
+<g transform="translate(30.5 0.5)">
+<g transform="translate(10 5.3333)">
+<text x="0 10 18.6667 22.6667 33.3333 39.3333 43.3333 51.3333 60 64 78 87.3333 96 104.6667" y="15.3333" font-size="16" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-weight="700" fill="#ffffff" xml:lang="en-us" xml:space="preserve">RaiDrive Mount</text>
+</g>
+<g transform="translate(425 0)">
+<g transform="translate(1 0)">
+<g opacity="0.5">
+<g transform="translate(8 7)">
+<g transform="matrix(0.8 0 0 0.8 0 0)">
+<path d="M17,13L13,13 13,17 11,17 11,13 7,13 7,11 11,11 11,7 13,7 13,11 17,11 M12,2C6.48,2 2,6.48 2,12 2,17.52 6.48,22 12,22 17.52,22 22,17.52 22,12 22,6.48 17.52,2 12,2z" transform="matrix(1 0 0 1 -2 -2)" fill-rule="evenodd" fill="#ffffff"/>
+</g>
+<g transform="translate(20 0.6667)">
+<text x="0 8 14.6667" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#ffffff" xml:lang="en-us" xml:space="preserve">Add</text>
+</g>
+</g>
+</g>
+<g transform="translate(57.3333 0)">
+<g opacity="0.5">
+<g transform="translate(8 7)">
+<g transform="translate(0.2183 0)">
+<g transform="matrix(0.8 0 0 0.8 0 0)">
+<path d="M12,15.5C10.07,15.5 8.5,13.93 8.5,12 8.5,10.07 10.07,8.5 12,8.5 13.93,8.5 15.5,10.07 15.5,12 15.5,13.93 13.93,15.5 12,15.5 M19.43,12.97C19.47,12.65 19.5,12.33 19.5,12 19.5,11.67 19.47,11.34 19.43,11L21.54,9.37C21.73,9.22,21.78,8.95,21.66,8.73L19.66,5.27C19.54,5.05,19.27,4.96,19.05,5.05L16.56,6.05C16.04,5.66,15.5,5.32,14.87,5.07L14.5,2.42C14.46,2.18,14.25,2,14,2L10,2C9.75,2,9.54,2.18,9.5,2.42L9.13,5.07C8.5,5.32,7.96,5.66,7.44,6.05L4.95,5.05C4.73,4.96,4.46,5.05,4.34,5.27L2.34,8.73C2.21,8.95,2.27,9.22,2.46,9.37L4.57,11C4.53,11.34 4.5,11.67 4.5,12 4.5,12.33 4.53,12.65 4.57,12.97L2.46,14.63C2.27,14.78,2.21,15.05,2.34,15.27L4.34,18.73C4.46,18.95,4.73,19.03,4.95,18.95L7.44,17.94C7.96,18.34,8.5,18.68,9.13,18.93L9.5,21.58C9.54,21.82,9.75,22,10,22L14,22C14.25,22,14.46,21.82,14.5,21.58L14.87,18.93C15.5,18.67,16.04,18.34,16.56,17.94L19.05,18.95C19.27,19.03,19.54,18.95,19.66,18.73L21.66,15.27C21.78,15.05,21.73,14.78,21.54,14.63L19.43,12.97z" transform="matrix(1 0 0 1 -2.2707 -2)" fill-rule="evenodd" fill="#ffffff"/>
+</g>
+</g>
+<g transform="translate(20 0.6667)">
+<text x="0 7.3333 14 18 22 24.6667 31.3333 38" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#ffffff" xml:lang="en-us" xml:space="preserve">Settings</text>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(137.3333 0)">
+<g opacity="0.5">
+<g transform="translate(8 7)">
+<g transform="matrix(0.8 0 0 0.8 0 0)">
+<path d="M12,19.2C9.5,19.2 7.29,17.92 6,16 6.03,14 10,12.9 12,12.9 14,12.9 17.97,14 18,16 16.71,17.92 14.5,19.2 12,19.2 M12,5C13.66,5 15,6.34 15,8 15,9.66 13.66,11 12,11 10.34,11 9,9.66 9,8 9,6.34 10.34,5 12,5 M12,2C6.48,2 2,6.48 2,12 2,17.52 6.48,22 12,22 17.52,22 22,17.52 22,12 22,6.47 17.5,2 12,2z" transform="matrix(1 0 0 1 -2 -2)" fill-rule="evenodd" fill="#9acd32"/>
+</g>
+<g transform="translate(20 0.6667)">
+<text x="0 6.6667 13.3333 20 26.6667 29.3333 37.3333 44" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#ffffff" xml:lang="en-us" xml:space="preserve">John Doe</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(226 8)" opacity="0.25">
+<path d="M0,0L1.3333333333333333,0 1.3333333333333333,14.666666666666666 0,14.666666666666666z" fill-rule="evenodd" fill="#ffffff"/>
+</g>
+</g>
+</g>
+<g transform="translate(0 30.6667)">
+<g transform="translate(0.5 0)">
+</g>
+</g>
+<g transform="translate(0.5 0.5)">
+<g shape-rendering="crispEdges">
+<image x="0" y="0" width="30" height="30" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEJSURBVHhe7dyhDcNAEEXBXMpyHWZuIc0FBLgG0/Tj8CsgTyfNwE+flu54ffb7sbDze8zTUp7zwH8JEBMgJkBMgJgAMQFiAsQEiAkQEyAmQEyAmAAxAWICxASICRATICZATICYADEBYgLEBIgJEBMgJkBMgJgAMQFiAsQEiAkQEyAmQEyAmAAxAWICxASICRATICZATICYADEBYmP1f0HXe5unpbiAmAAxAWICxASICRATICZATICYADEBYgLEBIgJEBMgJkBMgJgAMQFiAsQEiAkQEyAmQEyAmAAxAWICxASICRATICZATICYADEBYgLEBIgJEBMgJkBMgJgAMQFiAsQEiAkQEyD2A9WiCUXAtcW8AAAAAElFTkSuQmCC"/>
+</g>
+</g>
+<g transform="translate(682.8333 0.5)">
+<g opacity="0.8">
+<g transform="translate(18 10)">
+<g shape-rendering="crispEdges">
+<path d="M8.583,8L13,12.424 12.424,13 8,8.583 3.5759999999999996,13 3,12.424 7.417,8 3,3.5759999999999996 3.5759999999999996,3 8,7.417 12.424,3 13,3.5759999999999996z" transform="matrix(1 0 0 1 -3 -3)" fill-rule="nonzero" fill="#000000"/>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(0.5 0.5)">
+<g transform="translate(210.3333 30)" opacity="0.975">
+<path d="M0,0L518,0 518,595.5 0,595.5z" fill-rule="evenodd" fill="#f8f8f8"/>
+<g transform="translate(0 12)">
+</g>
+<g transform="translate(0 12)">
+<g transform="translate(27 0)">
+<g opacity="0.7">
+<path d="M35,18C35,27.38884074712349 27.38884074712349,35 18,35 8.611159252876512,35 1,27.38884074712349 1,18 1,8.611159252876512 8.611159252876512,1 18,1 27.38884074712349,1 35,8.611159252876512 35,18z" fill-rule="evenodd" fill="none" stroke="#9d9d9d" stroke-width="2" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(9.5 10)">
+<g transform="translate(1 0)">
+<g transform="translate(0 0.0808)">
+<g transform="matrix(1.0101 0 0 1.0101 0 0)">
+<path d="M4,15L4,9 12,9 12,4.16 19.84,12 12,19.84 12,15 4,15z" transform="matrix(1 0 0 1 -4 -4.16)" fill-rule="evenodd" fill="#000000"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(95 0)">
+<g transform="translate(0 6)">
+<text x="0 12 22.6667 29.3333 36 41.3333 52.6667 64" y="19.3333" font-size="20" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-weight="700" fill="#000000" xml:lang="en-us" xml:space="preserve">Settings</text>
+</g>
+</g>
+<g transform="translate(472 5)">
+<path d="M3,0L23,0A3,3,0,0,1,26,3L26,23A3,3,0,0,1,23,26L3,26A3,3,0,0,1,0,23L0,3A3,3,0,0,1,3,0z" fill-rule="evenodd" fill="#f7f7f7"/>
+<g transform="translate(3 3)">
+<path d="M15.07,11.25L14.17,12.17C13.45,12.89,13,13.5,13,15L11,15 11,14.5C11,13.39,11.45,12.39,12.17,11.67L13.41,10.41C13.78,10.05 14,9.55 14,9 14,7.89 13.1,7 12,7 10.9,7 10,7.9 10,9L8,9C8,6.79 9.79,5 12,5 14.21,5 16,6.79 16,9 16,9.88 15.64,10.67 15.07,11.25 M13,19L11,19 11,17 13,17 M12,2C6.48,2 2,6.48 2,12 2,17.52 6.48,22 12,22 17.52,22 22,17.52 22,12 22,6.47 17.5,2 12,2z" transform="matrix(1 0 0 1 -2 -2)" fill-rule="evenodd" fill="#000000"/>
+</g>
+</g>
+<g transform="translate(0 41)">
+<g transform="translate(0 10)">
+<g transform="translate(52.3333 0)">
+<text x="-0.33 7.67 14.3367 21.0033 27.67 32.3367 39.0033" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-weight="700" fill="#000000" xml:lang="en-us" xml:space="preserve">General</text>
+</g>
+</g>
+<g transform="translate(105 10)">
+<g transform="translate(1 1)">
+<path d="M0.5,0.5L13.474980354309082,0.5 13.474980354309082,12.598340034484863 0.5,12.598340034484863z" fill-rule="evenodd" fill="none" stroke="#707070" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L12.974980354309082,1 12.974980354309082,12.098340034484863 1,12.098340034484863z" fill-rule="evenodd" fill="#ffffff"/>
+<g transform="translate(1 1)">
+<g transform="translate(1 1)">
+<path d="M9.97498,1.2233399999999999L4.6983,9.09834 4.52164,9.09834 0,5.193309999999999 1.27664,3.5216499999999997 4.255,6.08833 8.33331,1.52588E-05 9.97498,1.2233399999999999z" fill-rule="nonzero" fill="#212121"/>
+</g>
+</g>
+</g>
+<g transform="translate(19.975 -0.2842)">
+<text x="0 7.3333 14 20.6667 23.3333 29.3333 33.3333 40 44 46.6667 50.6667 57.3333 60 67.3333 71.3333 78 82 86 92.6667" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">Register to Startup</text>
+<g transform="translate(103.3333 0.3333)">
+<g opacity="0.7">
+<path d="M13.5,7C13.5,10.589850873900158 10.589850873900158,13.5 7,13.5 3.4101491260998427,13.5 0.5,10.589850873900158 0.5,7 0.5,3.4101491260998427 3.4101491260998427,0.5 7,0.5 10.589850873900158,0.5 13.5,3.4101491260998427 13.5,7z" fill-rule="evenodd" fill="none" stroke="#9d9d9d" stroke-width="1" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(2 2)">
+<g transform="matrix(0.6313 0 0 0.6313 0 0)">
+<path d="M4,10L4,14 13,14 9.5,17.5 11.92,19.92 19.84,12 11.92,4.08 9.5,6.5 13,10 4,10z" transform="matrix(1 0 0 1 -4 -4.08)" fill-rule="evenodd" fill="#808080"/>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(0 15.0983)">
+<g transform="translate(1 1)">
+<path d="M0.5,0.5L13.474980354309082,0.5 13.474980354309082,12.598340034484863 0.5,12.598340034484863z" fill-rule="evenodd" fill="none" stroke="#707070" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L12.974980354309082,1 12.974980354309082,12.098340034484863 1,12.098340034484863z" fill-rule="evenodd" fill="#ffffff"/>
+<g transform="translate(1 1)">
+<g transform="translate(1 1)">
+<path d="M9.97498,1.2233399999999999L4.6983,9.09834 4.52164,9.09834 0,5.193309999999999 1.27664,3.5216499999999997 4.255,6.08833 8.33331,1.52588E-05 9.97498,1.2233399999999999z" fill-rule="nonzero" fill="#212121"/>
+</g>
+</g>
+</g>
+<g transform="translate(19.975 -1)">
+<text x="0 7.3333 14 20.6667 23.3333 30 32.6667 35.3333 42 44.6667 51.3333 57.3333 64 66.6667 73.3333 77.3333 84 88 90.6667 100 106.6667 113.3333 120 122.6667 126.6667 133.3333 140 142.6667 149.3333 153.3333 156 162 168.6667 171.3333 174 180 182.6667 188.6667 195.3333 202 208.6667 215.3333 221.3333 225.3333 232" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">Run File Explorer when the drive is connected</text>
+</g>
+</g>
+<g transform="translate(0 30.1967)">
+<g transform="translate(1 1)">
+<path d="M0.5,0.5L13.474980354309082,0.5 13.474980354309082,12.598340034484863 0.5,12.598340034484863z" fill-rule="evenodd" fill="none" stroke="#707070" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L12.974980354309082,1 12.974980354309082,12.098340034484863 1,12.098340034484863z" fill-rule="evenodd" fill="#ffffff"/>
+<g transform="translate(1 1)">
+<g transform="translate(1 1)">
+<path d="M9.97498,1.2233399999999999L4.6983,9.09834 4.52164,9.09834 0,5.193309999999999 1.27664,3.5216499999999997 4.255,6.08833 8.33331,1.52588E-05 9.97498,1.2233399999999999z" fill-rule="nonzero" fill="#212121"/>
+</g>
+</g>
+</g>
+<g transform="translate(19.975 -0.2842)">
+<text x="0 8 14 20.6667 23.3333 27.3333 34 40.6667 43.3333 49.3333 56 62 66 72.6667 83.3333 86 88.6667 94.6667 101.3333 108 110.6667 117.3333 124 126.6667 133.3333 136 142 148.6667 155.3333 162 168.6667 174.6667 178.6667 185.3333 192 194.6667 201.3333 205.3333 208 214" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">Use the custom icon on a connected drive</text>
+</g>
+</g>
+</g>
+<g transform="translate(0 65.295)">
+<g transform="translate(50.3333 0)">
+<g transform="matrix(1 0 0 1 0 0)">
+<text x="-0.33 7.0033 11.67 18.3367 27.0033 33.0033 39.67" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-weight="700" fill="#000000" xml:lang="en-us" xml:space="preserve">Browser</text>
+</g>
+</g>
+</g>
+<g transform="translate(105 65.295)">
+<g transform="translate(1 1)">
+<path d="M0.5,0.5L13.474980354309082,0.5 13.474980354309082,12.598340034484863 0.5,12.598340034484863z" fill-rule="evenodd" fill="none" stroke="#707070" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L12.974980354309082,1 12.974980354309082,12.098340034484863 1,12.098340034484863z" fill-rule="evenodd" fill="#ffffff"/>
+<g transform="translate(1 1)">
+</g>
+</g>
+<g transform="translate(19.975 -0.2842)">
+<text x="0 7.3333 11.3333 18 27.3333 33.3333 40 42.6667 45.3333 52 54.6667 61.3333 65.3333 68 74 80.6667 84.6667" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">Browse in private</text>
+</g>
+<g transform="translate(0 15.0983)">
+<path d="M0.5,0.5L259.5,0.5 259.5,25.5 0.5,25.5z" fill-rule="evenodd" fill="none" stroke="#cccccc" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L259,1 259,25 1,25z" fill-rule="evenodd" fill="#ffffff"/>
+<g transform="translate(1 1)">
+<g transform="translate(236 0)">
+<g transform="translate(7.5 10)">
+<path d="M0,0L3.5,4 7,0z" fill-rule="evenodd" fill="#333333"/>
+</g>
+</g>
+<g transform="translate(1 0)">
+<g transform="translate(4 4.6667)">
+<g transform="translate(0 -0)">
+<text x="0 8 14.6667 18.6667 25.3333 32 34.6667" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">Default</text>
+</g>
+<g transform="translate(162.6667 2)">
+<text x="0 5.3333 10.6667 16 18.6667 24 26.6667 32 37.3333 42.6667 48 50.6667 56" y="8.6667" font-size="9" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">153.0.4234.48</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(0 120.3934)">
+<g transform="translate(41.6667 0)">
+<g transform="matrix(1 0 0 1 0 0)">
+<text x="-0.33 6.3367 13.0033 19.67 26.3367 33.0033 39.67 46.3367" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-weight="700" fill="#000000" xml:lang="en-us" xml:space="preserve">Language</text>
+</g>
+</g>
+</g>
+<g transform="translate(105 114.3934)">
+<path d="M0.5,0.5L259.5,0.5 259.5,25.5 0.5,25.5z" fill-rule="evenodd" fill="none" stroke="#cccccc" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L259,1 259,25 1,25z" fill-rule="evenodd" fill="#ffffff"/>
+<g transform="translate(1 1)">
+<g transform="translate(236 0)">
+<g transform="translate(7.5 10)">
+<path d="M0,0L3.5,4 7,0z" fill-rule="evenodd" fill="#333333"/>
+</g>
+</g>
+<g transform="translate(1 0)">
+<g transform="translate(4 4.6667)">
+<g transform="matrix(1 0 0 1 0 0)">
+<text x="0 6.6667 13.3333 20 22.6667 25.3333 31.3333" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">English</text>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(264 0)">
+<path d="M3.5,0L22.5,0A3.5,3.5,0,0,1,26,3.5L26,22.5A3.5,3.5,0,0,1,22.5,26L3.5,26A3.5,3.5,0,0,1,0,22.5L0,3.5A3.5,3.5,0,0,1,3.5,0z" fill-rule="evenodd" fill="#cccccc"/>
+<path d="M3.5,1L22.5,1A2.5,2.5,0,0,1,25,3.5L25,22.5A2.5,2.5,0,0,1,22.5,25L3.5,25A2.5,2.5,0,0,1,1,22.5L1,3.5A2.5,2.5,0,0,1,3.5,1z" fill-rule="evenodd" fill="#f7f7f7"/>
+<g transform="translate(1 1)">
+<g transform="translate(5 4)">
+<clipPath id="c1"><path d="M0,0L14,0 14,16 0,16z" clip-rule="evenodd"/></clipPath>
+<g clip-path="url(#c1)">
+<g transform="translate(0 2)">
+<g transform="matrix(0.75 0 0 0.75 0 0)">
+<path d="M10,4L4,4C2.89,4,2,4.89,2,6L2,18C2,19.1,2.9,20,4,20L20,20C21.1,20,22,19.1,22,18L22,8C22,6.89,21.1,6,20,6L12,6 10,4z" transform="matrix(1 0 0 1 -2 -4)" fill-rule="evenodd" fill="#1e90ff"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(294 0)">
+<path d="M3.5,0L22.5,0A3.5,3.5,0,0,1,26,3.5L26,22.5A3.5,3.5,0,0,1,22.5,26L3.5,26A3.5,3.5,0,0,1,0,22.5L0,3.5A3.5,3.5,0,0,1,3.5,0z" fill-rule="evenodd" fill="#cccccc"/>
+<path d="M3.5,1L22.5,1A2.5,2.5,0,0,1,25,3.5L25,22.5A2.5,2.5,0,0,1,22.5,25L3.5,25A2.5,2.5,0,0,1,1,22.5L1,3.5A2.5,2.5,0,0,1,3.5,1z" fill-rule="evenodd" fill="#f7f7f7"/>
+<g transform="translate(1 1)">
+<g transform="translate(6 4)">
+<g transform="translate(0 2)">
+<g transform="matrix(0.75 0 0 0.75 0 0)">
+<path d="M17.65,6.35C16.2,4.9 14.21,4 12,4 7.58,4 4,7.58 4,12 4,16.42 7.58,20 12,20 15.73,20 18.84,17.45 19.73,14L17.65,14C16.83,16.33 14.61,18 12,18 8.69,18 6,15.31 6,12 6,8.69 8.69,6 12,6 13.66,6 15.14,6.69 16.22,7.78L13,11 20,11 20,4 17.65,6.35z" transform="matrix(1 0 0 1 -4 -4)" fill-rule="evenodd" fill="#1e90ff"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(367 0)">
+<path d="M3,0L23,0A3,3,0,0,1,26,3L26,23A3,3,0,0,1,23,26L3,26A3,3,0,0,1,0,23L0,3A3,3,0,0,1,3,0z" fill-rule="evenodd" fill="#f7f7f7"/>
+<g transform="translate(1 1)">
+<path d="M12,2A10,10,0,0,0,2,12C2,16.42 4.87,20.169999999999998 8.84,21.5 9.34,21.58 9.5,21.27 9.5,21 9.5,20.77 9.5,20.14 9.5,19.31 6.7299999999999995,19.91 6.14,17.97 6.14,17.97 5.68,16.81 5.029999999999999,16.5 5.029999999999999,16.5 4.12,15.879999999999999 5.1,15.899999999999999 5.1,15.899999999999999 6.1,15.969999999999999 6.63,16.93 6.63,16.93 7.5,18.45 8.969999999999999,18 9.54,17.759999999999998 9.629999999999999,17.11 9.889999999999999,16.67 10.17,16.42 7.949999999999999,16.17 5.62,15.309999999999999 5.62,11.5 5.62,10.389999999999999 6,9.5 6.6499999999999995,8.79 6.55,8.54 6.199999999999999,7.5 6.75,6.1499999999999995 6.75,6.1499999999999995 7.59,5.88 9.5,7.17 10.29,6.949999999999999 11.15,6.84 12,6.84 12.85,6.84 13.709999999999999,6.949999999999999 14.5,7.17 16.41,5.88 17.25,6.1499999999999995 17.25,6.1499999999999995 17.8,7.5 17.45,8.54 17.349999999999998,8.79 18,9.5 18.38,10.389999999999999 18.38,11.5 18.38,15.319999999999999 16.04,16.16 13.809999999999999,16.41 14.17,16.72 14.5,17.33 14.5,18.259999999999998 14.5,19.599999999999998 14.5,20.68 14.5,21 14.5,21.27 14.66,21.59 15.17,21.5 19.14,20.16 22,16.42 22,12A10,10,0,0,0,12,2z" fill-rule="evenodd" fill="#000000"/>
+</g>
+</g>
+<g transform="translate(0 28)">
+<path d="M0.5,0.5L259.5,0.5 259.5,25.5 0.5,25.5z" fill-rule="evenodd" fill="none" stroke="#cccccc" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L259,1 259,25 1,25z" fill-rule="evenodd" fill="#ffffff"/>
+<g transform="translate(1 1)">
+<g transform="translate(236 0)">
+<g transform="translate(7.5 10)">
+<path d="M0,0L3.5,4 7,0z" fill-rule="evenodd" fill="#333333"/>
+</g>
+</g>
+<g transform="translate(1 0)">
+<g transform="translate(4 5)">
+<text x="0 6.6667 14 21.3333 28.6667 32.6667" y="10.6667" font-size="12" font-family="Segoe UI, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">Roboto</text>
+</g>
+</g>
+</g>
+<g transform="translate(264 0)">
+<path d="M3.5,0L48.5,0A3.5,3.5,0,0,1,52,3.5L52,22.5A3.5,3.5,0,0,1,48.5,26L3.5,26A3.5,3.5,0,0,1,0,22.5L0,3.5A3.5,3.5,0,0,1,3.5,0z" fill-rule="evenodd" fill="#cccccc"/>
+<path d="M3.5,1L48.5,1A2.5,2.5,0,0,1,51,3.5L51,22.5A2.5,2.5,0,0,1,48.5,25L3.5,25A2.5,2.5,0,0,1,1,22.5L1,3.5A2.5,2.5,0,0,1,3.5,1z" fill-rule="evenodd" fill="#f7f7f7"/>
+<g transform="translate(1 1)">
+<g transform="translate(5.3333 4.6667)">
+<text x="0 8 14.6667 18.6667 25.3333 32 35.3333" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-weight="700" fill="#000000" xml:lang="en-us" xml:space="preserve">Default</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(0 182.3934)">
+<g transform="translate(34.3333 0)">
+<g transform="matrix(1 0 0 1 0 0)">
+<text x="-0.33 7.67 14.3367 20.3367 27.0033 33.67 36.3367 43.0033 49.67 53.67" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-weight="700" fill="#000000" xml:lang="en-us" xml:space="preserve">Cache path</text>
+</g>
+</g>
+</g>
+<g transform="translate(105 176.3934)">
+<path d="M0.5,0.5L306.5,0.5 306.5,25.5 0.5,25.5z" fill-rule="evenodd" fill="none" stroke="#cccccc" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L306,1 306,25 1,25z" fill-rule="evenodd" fill="#ffffff"/>
+<g transform="translate(1 1)">
+<clipPath id="c2"><path d="M0,0L307,0 307,26 0,26z" clip-rule="evenodd"/></clipPath>
+<g transform="translate(-1 -1)" clip-path="url(#c2)">
+<g transform="translate(2 0)">
+<g transform="translate(0 6.3333)">
+<text x="0 7.3333 10 14 20.6667 24.6667 31.3333 38 42 48 58 66 72 76 82 86 94.6667 101.3333 107.3333 114 120.6667 127.3333 132.6667 138 144 150.6667 154.6667 161.3333 167.3333 170 178 182 184.6667 190 196 199.3333 209.3333 216 222.6667 229.3333 233.3333 237.3333 244.6667 250.6667 256 262.6667" y="10" font-size="11" font-family="Segoe UI, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">C:\ProgramData\OpenBoxLab\RaiDrive Mount\Cache</text>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(311 0)">
+<path d="M3.5,0L22.5,0A3.5,3.5,0,0,1,26,3.5L26,22.5A3.5,3.5,0,0,1,22.5,26L3.5,26A3.5,3.5,0,0,1,0,22.5L0,3.5A3.5,3.5,0,0,1,3.5,0z" fill-rule="evenodd" fill="#cccccc"/>
+<path d="M3.5,1L22.5,1A2.5,2.5,0,0,1,25,3.5L25,22.5A2.5,2.5,0,0,1,22.5,25L3.5,25A2.5,2.5,0,0,1,1,22.5L1,3.5A2.5,2.5,0,0,1,3.5,1z" fill-rule="evenodd" fill="#f7f7f7"/>
+<g transform="translate(1 1)">
+<g transform="translate(5 4)">
+<clipPath id="c3"><path d="M0,0L14,0 14,16 0,16z" clip-rule="evenodd"/></clipPath>
+<g clip-path="url(#c3)">
+<g transform="translate(0 2)">
+<g transform="matrix(0.75 0 0 0.75 0 0)">
+<path d="M10,4L4,4C2.89,4,2,4.89,2,6L2,18C2,19.1,2.9,20,4,20L20,20C21.1,20,22,19.1,22,18L22,8C22,6.89,21.1,6,20,6L12,6 10,4z" transform="matrix(1 0 0 1 -2 -4)" fill-rule="evenodd" fill="#1e90ff"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(341 0)">
+<path d="M3.5,0L48.5,0A3.5,3.5,0,0,1,52,3.5L52,22.5A3.5,3.5,0,0,1,48.5,26L3.5,26A3.5,3.5,0,0,1,0,22.5L0,3.5A3.5,3.5,0,0,1,3.5,0z" fill-rule="evenodd" fill="#cccccc"/>
+<path d="M3.5,1L48.5,1A2.5,2.5,0,0,1,51,3.5L51,22.5A2.5,2.5,0,0,1,48.5,25L3.5,25A2.5,2.5,0,0,1,1,22.5L1,3.5A2.5,2.5,0,0,1,3.5,1z" fill-rule="evenodd" fill="#f7f7f7"/>
+<g transform="translate(1 1)">
+<g transform="translate(5.3333 4.6667)">
+<text x="0 8 14.6667 18.6667 25.3333 32 35.3333" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-weight="700" fill="#000000" xml:lang="en-us" xml:space="preserve">Default</text>
+</g>
+</g>
+</g>
+<g transform="translate(0 30)">
+<g transform="translate(0 5)">
+<text x="0 6.6667 12 17.3333 22.6667 28 30.6667 33.3333 36 39.3333 44.6667 48 50.6667 59.3333" y="9.3333" font-size="10" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">Cache lifetime</text>
+<text x="64.6667" y="9.3333" font-size="10" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">:</text>
+</g>
+<g transform="translate(73.3333 5)">
+<text x="0 6 11.3333 16.6667" y="9.3333" font-size="10" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">Read</text>
+</g>
+<g transform="translate(97.3333 0)">
+<path d="M0.5,0.5L62.833333333333336,0.5 62.833333333333336,21.5 0.5,21.5z" fill-rule="evenodd" fill="none" stroke="#cccccc" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L62.333333333333336,1 62.333333333333336,21 1,21z" fill-rule="evenodd" fill="#ffffff"/>
+<g transform="translate(1 1)">
+<g transform="translate(39.3333 0)">
+<g transform="translate(7.5 8)">
+<path d="M0,0L3.5,4 7,0z" fill-rule="evenodd" fill="#333333"/>
+</g>
+</g>
+<g transform="translate(1 0)">
+<g transform="translate(0 4)">
+<text x="0 5.3333 10.6667 13.3333 18.6667 24 26.6667 32" y="9.3333" font-size="10" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">00:30:00</text>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(164.6667 5)">
+<text x="0 8.6667 12 14.6667 18" y="9.3333" font-size="10" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">Write</text>
+</g>
+<g transform="translate(190 0)">
+<path d="M0.5,0.5L62.833333333333336,0.5 62.833333333333336,21.5 0.5,21.5z" fill-rule="evenodd" fill="none" stroke="#cccccc" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L62.333333333333336,1 62.333333333333336,21 1,21z" fill-rule="evenodd" fill="#ffffff"/>
+<g transform="translate(1 1)">
+<g transform="translate(39.3333 0)">
+<g transform="translate(7.5 8)">
+<path d="M0,0L3.5,4 7,0z" fill-rule="evenodd" fill="#333333"/>
+</g>
+</g>
+<g transform="translate(1 0)">
+<g transform="translate(0 4)">
+<text x="0 5.3333 10.6667 13.3333 18.6667 24 26.6667 32" y="9.3333" font-size="10" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">00:30:00</text>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(337 0)">
+<g transform="translate(4 0)">
+<path d="M3.5,0L48.5,0A3.5,3.5,0,0,1,52,3.5L52,18.5A3.5,3.5,0,0,1,48.5,22L3.5,22A3.5,3.5,0,0,1,0,18.5L0,3.5A3.5,3.5,0,0,1,3.5,0z" fill-rule="evenodd" fill="#cccccc"/>
+<path d="M3.5,1L48.5,1A2.5,2.5,0,0,1,51,3.5L51,18.5A2.5,2.5,0,0,1,48.5,21L3.5,21A2.5,2.5,0,0,1,1,18.5L1,3.5A2.5,2.5,0,0,1,3.5,1z" fill-rule="evenodd" fill="#f7f7f7"/>
+<g transform="translate(1 1)">
+<g transform="translate(5.3333 2.6667)">
+<text x="0 8 14.6667 18.6667 25.3333 32 35.3333" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-weight="700" fill="#000000" xml:lang="en-us" xml:space="preserve">Default</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(0 246.3934)">
+<g transform="translate(56.3333 0)">
+<g transform="matrix(1 0 0 1 0 0)">
+<text x="-0.33 7.67 14.3367 21.0033 27.67 31.67" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-weight="700" fill="#000000" xml:lang="en-us" xml:space="preserve">Update</text>
+</g>
+</g>
+</g>
+<g transform="translate(105 241.3934)">
+<path d="M3.5,0L80.5,0A3.5,3.5,0,0,1,84,3.5L84,21.5A3.5,3.5,0,0,1,80.5,25L3.5,25A3.5,3.5,0,0,1,0,21.5L0,3.5A3.5,3.5,0,0,1,3.5,0z" fill-rule="evenodd" fill="#cccccc"/>
+<path d="M3.5,1L80.5,1A2.5,2.5,0,0,1,83,3.5L83,21.5A2.5,2.5,0,0,1,80.5,24L3.5,24A2.5,2.5,0,0,1,1,21.5L1,3.5A2.5,2.5,0,0,1,3.5,1z" fill-rule="evenodd" fill="#f7f7f7"/>
+<g transform="translate(1 1)">
+<g transform="translate(24 4.1667)">
+<text x="0 8 14.6667 21.3333 27.3333" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-weight="700" fill="#000000" xml:lang="en-us" xml:space="preserve">Check</text>
+</g>
+</g>
+<g transform="translate(84 5.1667)">
+<g transform="translate(6 0)">
+<text x="0 6.6667 13.3333 20 22.6667 29.3333 33.3333 40 42.6667 49.3333 55.3333 58 64.6667 71.3333 74 78 84.6667 91.3333 94 96.6667 103.3333 107.3333 114 120 124 126.6667 132.6667 139.3333 143.3333 149.3333 152 158.6667" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">You are using the latest version</text>
+</g>
+</g>
+</g>
+<g transform="translate(0 280.3934)">
+<g transform="translate(63.6667 0)">
+<g transform="matrix(1 0 0 1 0 0)">
+<text x="-0.33 7.67 12.3367 19.0033 25.0033" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-weight="700" fill="#000000" xml:lang="en-us" xml:space="preserve">Proxy</text>
+</g>
+</g>
+</g>
+<g transform="translate(105 274.3934)">
+<path d="M0.5,0.5L62.16666666666667,0.5 62.16666666666667,25.5 0.5,25.5z" fill-rule="evenodd" fill="none" stroke="#cccccc" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L61.66666666666667,1 61.66666666666667,25 1,25z" fill-rule="evenodd" fill="#ffffff"/>
+<g transform="translate(1 1)">
+<g transform="translate(38.6667 0)">
+<g transform="translate(7.5 10)">
+<path d="M0,0L3.5,4 7,0z" fill-rule="evenodd" fill="#333333"/>
+</g>
+</g>
+<g transform="translate(1 0)">
+<g transform="translate(4 4.6667)">
+<text x="0 8.6667 15.3333 22" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">None</text>
+</g>
+</g>
+</g>
+<g opacity="0.6">
+<path d="M0.5,0.5L62.16666666666667,0.5 62.16666666666667,25.5 0.5,25.5z" fill-rule="evenodd" fill="none" stroke="#ffffff" stroke-opacity="0.6471" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L61.66666666666667,1 61.66666666666667,25 1,25z" fill-rule="evenodd" fill="#ffffff" fill-opacity="0.6471"/>
+</g>
+<g transform="translate(64.6667 0)">
+<path d="M0.5,0.5L189.16666666666666,0.5 189.16666666666666,25.5 0.5,25.5z" fill-rule="evenodd" fill="none" stroke="#cccccc" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L188.66666666666666,1 188.66666666666666,25 1,25z" fill-rule="evenodd" fill="#ffffff"/>
+<g transform="translate(1 1)">
+<g transform="translate(0 4.6667)">
+<clipPath id="c4"><path d="M0,0L187.66666666666666,0 187.66666666666666,14.666666666666666 0,14.666666666666666z" clip-rule="evenodd"/></clipPath>
+<g clip-path="url(#c4)">
+<g transform="translate(2 0)">
+</g>
+</g>
+</g>
+<g transform="translate(4 4.6667)" opacity="0.6">
+<text x="0 6.6667 13.3333 19.3333 23.3333 26.6667 32.6667 38.6667 45.3333 55.3333 62 64.6667 70.6667 74 80 86.6667" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-style="italic" fill="#000000" xml:lang="en-us" xml:space="preserve">host.example.com</text>
+</g>
+</g>
+<g opacity="0.6">
+<path d="M0.5,0.5L189.16666666666666,0.5 189.16666666666666,25.5 0.5,25.5z" fill-rule="evenodd" fill="none" stroke="#ffffff" stroke-opacity="0.6471" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L188.66666666666666,1 188.66666666666666,25 1,25z" fill-rule="evenodd" fill="#ffffff" fill-opacity="0.6471"/>
+</g>
+</g>
+<g transform="translate(254.3333 0)">
+<g transform="translate(0 5.6667)">
+<text x="0" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">:</text>
+</g>
+<g transform="translate(2.6667 0)">
+<path d="M0.5,0.5L79.5,0.5 79.5,25.5 0.5,25.5z" fill-rule="evenodd" fill="none" stroke="#cccccc" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L79,1 79,25 1,25z" fill-rule="evenodd" fill="#ffffff"/>
+<g transform="translate(1 1)">
+<g transform="translate(0 4.6667)">
+<clipPath id="c5"><path d="M0,0L78,0 78,14.666666666666666 0,14.666666666666666z" clip-rule="evenodd"/></clipPath>
+<g clip-path="url(#c5)">
+<g transform="translate(2 0)">
+<text x="0" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-style="italic" fill="#000000" xml:lang="en-us" xml:space="preserve">0</text>
+</g>
+</g>
+</g>
+</g>
+<g opacity="0.6">
+<path d="M0.5,0.5L79.5,0.5 79.5,25.5 0.5,25.5z" fill-rule="evenodd" fill="none" stroke="#ffffff" stroke-opacity="0.6471" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L79,1 79,25 1,25z" fill-rule="evenodd" fill="#ffffff" fill-opacity="0.6471"/>
+</g>
+</g>
+</g>
+<g transform="translate(341 0)">
+<path d="M3.5,0L48.5,0A3.5,3.5,0,0,1,52,3.5L52,22.5A3.5,3.5,0,0,1,48.5,26L3.5,26A3.5,3.5,0,0,1,0,22.5L0,3.5A3.5,3.5,0,0,1,3.5,0z" fill-rule="evenodd" fill="#cccccc"/>
+<path d="M3.5,1L48.5,1A2.5,2.5,0,0,1,51,3.5L51,22.5A2.5,2.5,0,0,1,48.5,25L3.5,25A2.5,2.5,0,0,1,1,22.5L1,3.5A2.5,2.5,0,0,1,3.5,1z" fill-rule="evenodd" fill="#f7f7f7"/>
+<g opacity="0.7">
+<path d="M3,0L49,0A3,3,0,0,1,52,3L52,23A3,3,0,0,1,49,26L3,26A3,3,0,0,1,0,23L0,3A3,3,0,0,1,3,0z" fill-rule="evenodd" fill="#ffffff" fill-opacity="0.6471"/>
+</g>
+<g transform="translate(1 1)" opacity="0.3">
+<g transform="translate(5.3333 4.6667)">
+<text x="0 8 14.6667 18.6667 25.3333 32 35.3333" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-weight="700" fill="#000000" xml:lang="en-us" xml:space="preserve">Default</text>
+</g>
+</g>
+</g>
+<g transform="translate(0 28)">
+<path d="M0.5,0.5L125.5,0.5 125.5,25.5 0.5,25.5z" fill-rule="evenodd" fill="none" stroke="#cccccc" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L125,1 125,25 1,25z" fill-rule="evenodd" fill="#ffffff"/>
+<g transform="translate(1 1)">
+<clipPath id="c6"><path d="M0,0L116,0 116,16 0,16z" clip-rule="evenodd"/></clipPath>
+<g transform="translate(4 4)" clip-path="url(#c6)">
+<g transform="translate(2 0)">
+<g transform="translate(0 0.6667)">
+</g>
+</g>
+</g>
+<g transform="translate(4 0.6667)" opacity="0.6">
+<text x="4 10.6667 16.6667 22.6667 26.6667 33.3333 40 50" y="15.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-style="italic" fill="#000000" xml:lang="en-us" xml:space="preserve">username</text>
+</g>
+</g>
+<g opacity="0.6">
+<path d="M0.5,0.5L125.5,0.5 125.5,25.5 0.5,25.5z" fill-rule="evenodd" fill="none" stroke="#ffffff" stroke-opacity="0.6471" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L125,1 125,25 1,25z" fill-rule="evenodd" fill="#ffffff" fill-opacity="0.6471"/>
+</g>
+<g transform="translate(128 0)">
+<path d="M0.5,0.5L125.5,0.5 125.5,25.5 0.5,25.5z" fill-rule="evenodd" fill="none" stroke="#cccccc" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L125,1 125,25 1,25z" fill-rule="evenodd" fill="#ffffff"/>
+<g transform="translate(1 1)">
+<clipPath id="c7"><path d="M0,0L116,0 116,16 0,16z" clip-rule="evenodd"/></clipPath>
+<g transform="translate(4 4)" clip-path="url(#c7)">
+<g transform="translate(2 0)">
+<g transform="translate(0 0.6667)">
+</g>
+</g>
+</g>
+<g transform="translate(4 0.6667)" opacity="0.6">
+<text x="4 10.6667 17.3333 23.3333 29.3333 38 44.6667 48.6667" y="15.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-style="italic" fill="#000000" xml:lang="en-us" xml:space="preserve">password</text>
+</g>
+</g>
+<g opacity="0.6">
+<path d="M0.5,0.5L125.5,0.5 125.5,25.5 0.5,25.5z" fill-rule="evenodd" fill="none" stroke="#ffffff" stroke-opacity="0.6471" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L125,1 125,25 1,25z" fill-rule="evenodd" fill="#ffffff" fill-opacity="0.6471"/>
+</g>
+</g>
+</g>
+<g transform="translate(341 28)">
+<path d="M3.5,0L48.5,0A3.5,3.5,0,0,1,52,3.5L52,22.5A3.5,3.5,0,0,1,48.5,26L3.5,26A3.5,3.5,0,0,1,0,22.5L0,3.5A3.5,3.5,0,0,1,3.5,0z" fill-rule="evenodd" fill="#cccccc"/>
+<path d="M3.5,1L48.5,1A2.5,2.5,0,0,1,51,3.5L51,22.5A2.5,2.5,0,0,1,48.5,25L3.5,25A2.5,2.5,0,0,1,1,22.5L1,3.5A2.5,2.5,0,0,1,3.5,1z" fill-rule="evenodd" fill="#f7f7f7"/>
+<g opacity="0.7">
+<path d="M3,0L49,0A3,3,0,0,1,52,3L52,23A3,3,0,0,1,49,26L3,26A3,3,0,0,1,0,23L0,3A3,3,0,0,1,3,0z" fill-rule="evenodd" fill="#ffffff" fill-opacity="0.6471"/>
+</g>
+<g transform="translate(1 1)" opacity="0.3">
+<g transform="translate(9.6667 4.6667)">
+<text x="0 8 14.6667 21.3333 24.6667" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-weight="700" fill="#000000" xml:lang="en-us" xml:space="preserve">Apply</text>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(0 336.3934)">
+<g transform="translate(69 0)">
+<g transform="matrix(1 0 0 1 0 0)">
+<text x="-0.33 6.3367 13.0033 19.0033" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-weight="700" fill="#000000" xml:lang="en-us" xml:space="preserve">Lock</text>
+</g>
+</g>
+</g>
+<g transform="translate(105 336.3934)">
+<g transform="translate(1 1)">
+<path d="M0.5,0.5L13.474980354309082,0.5 13.474980354309082,12.598340034484863 0.5,12.598340034484863z" fill-rule="evenodd" fill="none" stroke="#707070" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L12.974980354309082,1 12.974980354309082,12.098340034484863 1,12.098340034484863z" fill-rule="evenodd" fill="#ffffff"/>
+<g transform="translate(1 1)">
+</g>
+</g>
+<g transform="translate(19.975 -0.2842)">
+<text x="0 8 14 20.6667 23.3333 30 36.6667 43.3333 46 48.6667 54.6667 61.3333 65.3333 68 74.6667 81.3333 84 86.6667 93.3333 99.3333" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">Use application lock</text>
+</g>
+<g transform="translate(0 15.0983)">
+<g transform="translate(1 1)">
+<path d="M0.5,0.5L13.474980354309082,0.5 13.474980354309082,12.598340034484863 0.5,12.598340034484863z" fill-rule="evenodd" fill="none" stroke="#bcbcbc" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L12.974980354309082,1 12.974980354309082,12.098340034484863 1,12.098340034484863z" fill-rule="evenodd" fill="#e6e6e6"/>
+<g transform="translate(1 1)">
+<g transform="translate(1 1)">
+<path d="M9.97498,1.2233399999999999L4.6983,9.09834 4.52164,9.09834 0,5.193309999999999 1.27664,3.5216499999999997 4.255,6.08833 8.33331,1.52588E-05 9.97498,1.2233399999999999z" fill-rule="nonzero" fill="#707070"/>
+</g>
+</g>
+</g>
+<g transform="translate(19.975 -0.2842)">
+<text x="0 8 10.6667 16.6667 22.6667 29.3333 36 42.6667 49.3333 55.3333 59.3333 62 68.6667 72.6667 76.6667 83.3333 87.3333 90 92.6667 99.3333 102 108.6667 111.3333 115.3333 118 128.6667" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">Disconnect after idle time</text>
+</g>
+<g transform="translate(0 15.0983)">
+<g transform="translate(1 1)">
+<path d="M0.5,0.5L13.474980354309082,0.5 13.474980354309082,12.598340034484863 0.5,12.598340034484863z" fill-rule="evenodd" fill="none" stroke="#bcbcbc" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L12.974980354309082,1 12.974980354309082,12.098340034484863 1,12.098340034484863z" fill-rule="evenodd" fill="#e6e6e6"/>
+<g transform="translate(1 1)">
+</g>
+</g>
+<g transform="translate(19.975 -0.2842)">
+<text x="0 8 14.6667 21.3333 28 34.6667 40.6667 44.6667 47.3333 54 58 62 68.6667 72.6667 75.3333 82 88.6667 91.3333 98 104" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">Connect after unlock</text>
+</g>
+</g>
+</g>
+<g transform="translate(271.6667 0)">
+<g transform="translate(0 3.6667)">
+<text x="0 3.3333 10 12.6667 19.3333 22 26 28.6667 39.3333" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">Idle time</text>
+</g>
+<g transform="translate(50 0)">
+<path d="M0.5,0.5L70.83333333333334,0.5 70.83333333333334,21.5 0.5,21.5z" fill-rule="evenodd" fill="none" stroke="#cccccc" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L70.33333333333334,1 70.33333333333334,21 1,21z" fill-rule="evenodd" fill="#ffffff"/>
+<g transform="translate(1 1)">
+<g transform="translate(47.3333 0)">
+<g transform="translate(7.5 8)">
+<path d="M0,0L3.5,4 7,0z" fill-rule="evenodd" fill="#333333"/>
+</g>
+</g>
+<g transform="translate(1 0)">
+<g transform="translate(0 2.6667)">
+<text x="0 6.6667 13.3333 16 22.6667 29.3333 32 38.6667" y="11.3333" font-size="12" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">00:01:00</text>
+</g>
+</g>
+</g>
+<g opacity="0.6">
+<path d="M0.5,0.5L70.83333333333334,0.5 70.83333333333334,21.5 0.5,21.5z" fill-rule="evenodd" fill="none" stroke="#ffffff" stroke-opacity="0.6471" stroke-width="1" stroke-miterlimit="10"/>
+<path d="M1,1L70.33333333333334,1 70.33333333333334,21 1,21z" fill-rule="evenodd" fill="#ffffff" fill-opacity="0.6471"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(68 473.5)">
+<g transform="matrix(0.5635 0 0 0.5635 0 0)">
+<g transform="translate(28.39 0)">
+<path d="M0,0L28.4,0 28.4,28.39 0,28.39z" fill-rule="evenodd" fill="#1790ba"/>
+</g>
+<g transform="translate(28.39 28.39)">
+<path d="M0,0L28.4,0 28.4,28.4 0,28.4z" fill-rule="evenodd" fill="#3a6995"/>
+</g>
+<path d="M0,0L28.39,0 28.39,56.79 0,56.79z" fill-rule="evenodd" fill="#70bf54"/>
+<path d="M85.69,34.23L79.13,34.23 79.13,48.86 70.89999999999999,48.86 70.89999999999999,8.9 85.74,8.9C90.46,8.9 94.1,9.950000000000001 96.66,12.049999999999999 99.22,14.16 100.5,17.130000000000003 100.5,20.97 100.5,23.7 99.91,25.97 98.72999999999999,27.79 97.55,29.61 95.75999999999999,31.06 93.36999999999999,32.14L102.00999999999999,48.47 102.00999999999999,48.849999999999994 93.17999999999999,48.849999999999994 85.69000000000001,34.22z M79.13,27.559999999999995L85.77,27.559999999999995C87.83999999999999,27.559999999999995 89.44,27.039999999999996 90.57,25.979999999999997 91.71,24.929999999999996 92.27,23.479999999999997 92.27,21.629999999999995 92.27,19.779999999999994 91.72999999999999,18.269999999999996 90.66,17.189999999999994 89.58999999999999,16.109999999999992 87.95,15.579999999999995 85.72999999999999,15.579999999999995L79.11999999999999,15.579999999999995 79.11999999999999,27.569999999999993z" fill-rule="evenodd" fill="#1790ba"/>
+<path d="M123.44999999999999,48.849999999999994C123.08,48.14 122.82,47.25 122.64999999999999,46.19 120.72999999999999,48.33 118.22999999999999,49.4 115.16000000000001,49.4 112.25000000000001,49.4 109.83999999999999,48.559999999999995 107.92999999999999,46.87 106.02000000000001,45.19 105.06,43.059999999999995 105.06,40.5 105.06,37.35 106.22999999999999,34.94 108.55999999999999,33.26 110.89,31.569999999999997 114.27,30.729999999999997 118.67999999999999,30.709999999999997L122.33000000000001,30.709999999999997 122.33000000000001,29.009999999999998C122.33000000000001,27.639999999999997 121.98000000000002,26.54 121.27000000000001,25.72 120.57,24.9 119.46000000000001,24.49 117.94000000000001,24.49 116.61000000000001,24.49 115.55000000000001,24.81 114.80000000000001,25.45 114.03999999999999,26.09 113.66000000000001,26.97 113.66000000000001,28.08L105.73000000000002,28.08C105.73000000000002,26.36 106.26000000000002,24.77 107.32000000000002,23.299999999999997 108.38000000000002,21.839999999999996 109.88000000000002,20.689999999999998 111.82000000000002,19.859999999999996 113.75000000000003,19.029999999999998 115.93000000000002,18.609999999999996 118.35000000000002,18.609999999999996 122.01000000000002,18.609999999999996 124.91000000000003,19.529999999999998 127.06000000000003,21.369999999999997 129.21000000000004,23.209999999999997 130.28000000000003,25.79 130.28000000000003,29.119999999999997L130.28000000000003,41.989999999999995C130.30000000000004,44.809999999999995,130.69000000000003,46.94,131.46000000000004,48.38999999999999L131.46000000000004,48.85999999999999 123.45000000000003,48.85999999999999z M116.89,43.33C118.05999999999999,43.33 119.14,43.07 120.13,42.55 121.11999999999999,42.029999999999994 121.85,41.33 122.33,40.449999999999996L122.33,35.349999999999994 119.36999999999999,35.349999999999994C115.39999999999999,35.349999999999994,113.28,36.71999999999999,113.03,39.46999999999999L113,39.93999999999999C113,40.92999999999999 113.35,41.73999999999999 114.03999999999999,42.37999999999999 114.74000000000001,43.01999999999999 115.69000000000001,43.33999999999999 116.89999999999999,43.33999999999999z" fill-rule="evenodd" fill="#1790ba"/>
+<path d="M136.32,11.479999999999999C136.32,10.29 136.72,9.309999999999999 137.51,8.549999999999999 138.31,7.780000000000001 139.39,7.390000000000001 140.76,7.390000000000001 142.13,7.390000000000001 143.19,7.77 144,8.549999999999999 144.81,9.309999999999999 145.20999999999998,10.29 145.20999999999998,11.479999999999999 145.20999999999998,12.67 144.79999999999998,13.67 143.98999999999998,14.440000000000001 143.18,15.209999999999999 142.10000000000002,15.590000000000002 140.76999999999998,15.590000000000002 139.44,15.590000000000002 138.35999999999999,15.200000000000001 137.54999999999998,14.440000000000001 136.73000000000002,13.670000000000002 136.32999999999998,12.680000000000001 136.32999999999998,11.479999999999999z M144.75,48.849999999999994L136.79,48.849999999999994 136.79,19.16 144.75,19.16 144.75,48.849999999999994z" fill-rule="evenodd" fill="#1790ba"/>
+<path d="M151.79,48.849999999999994L151.79,8.9 164.07999999999998,8.9C167.58999999999997,8.9 170.73999999999998,9.690000000000001 173.51,11.27 176.28,12.86 178.44,15.11 180,18.02 181.56,20.939999999999998 182.32999999999998,24.259999999999998 182.32999999999998,27.97L182.32999999999998,29.81C182.32999999999998,33.519999999999996 181.56,36.82 180.04000000000002,39.71 178.51000000000002,42.6 176.35999999999999,44.839999999999996 173.57999999999998,46.43 170.79999999999998,48.019999999999996 167.66000000000003,48.82 164.17000000000002,48.839999999999996L151.79999999999998,48.839999999999996z M160.01999999999998,15.569999999999999L160.01999999999998,42.239999999999995 163.99999999999997,42.239999999999995C167.21999999999997,42.239999999999995 169.67999999999998,41.190000000000005 171.37999999999997,39.089999999999996 173.07999999999996,36.980000000000004 173.94999999999996,33.980000000000004 173.98999999999998,30.060000000000002L173.98999999999998,27.950000000000003C173.98999999999998,23.890000000000004 173.14999999999998,20.810000000000002 171.46999999999997,18.720000000000002 169.78999999999996,16.62 167.32999999999998,15.580000000000002 164.08999999999997,15.580000000000002L160.02999999999997,15.580000000000002z" fill-rule="evenodd" fill="#3a6995"/>
+<path d="M204.48,26.599999999999998C203.39999999999998,26.459999999999997 202.45,26.380000000000003 201.63,26.380000000000003 198.63,26.380000000000003 196.66,27.390000000000004 195.73,29.430000000000003L195.73,48.86 187.79999999999998,48.86 187.79999999999998,19.16 195.29,19.16 195.51,22.7C197.1,19.97 199.31,18.61 202.12,18.61 203,18.61 203.82,18.73 204.59,18.97L204.48,26.599999999999998z" fill-rule="evenodd" fill="#3a6995"/>
+<path d="M208.23999999999998,11.479999999999999C208.23999999999998,10.29 208.63,9.309999999999999 209.42999999999998,8.549999999999999 210.22,7.780000000000001 211.31,7.390000000000001 212.67999999999998,7.390000000000001 214.04999999999998,7.390000000000001 215.10999999999999,7.77 215.92000000000002,8.549999999999999 216.72000000000003,9.309999999999999 217.13000000000002,10.29 217.13000000000002,11.479999999999999 217.13000000000002,12.67 216.72000000000003,13.67 215.91000000000003,14.440000000000001 215.09000000000003,15.209999999999999 214.02000000000004,15.590000000000002 212.69000000000003,15.590000000000002 211.35999999999999,15.590000000000002 210.28000000000003,15.200000000000001 209.47000000000003,14.440000000000001 208.65000000000003,13.670000000000002 208.25000000000003,12.680000000000001 208.25000000000003,11.479999999999999z M216.66,48.849999999999994L208.7,48.849999999999994 208.7,19.16 216.66,19.16 216.66,48.849999999999994z" fill-rule="evenodd" fill="#3a6995"/>
+<path d="M234.31,39.17L239.82999999999998,19.16 248.11999999999998,19.16 238.10999999999999,48.849999999999994 230.54000000000002,48.849999999999994 220.51999999999998,19.16 228.81,19.16 234.32999999999998,39.17z" fill-rule="evenodd" fill="#3a6995"/>
+<path d="M265.27,49.4C260.91999999999996,49.4 257.37,48.059999999999995 254.64,45.39 251.91,42.72 250.54,39.16 250.54,34.72L250.54,33.949999999999996C250.54,30.969999999999995 251.11999999999998,28.299999999999997 252.26999999999998,25.949999999999996 253.42,23.599999999999994 255.04999999999998,21.789999999999996 257.15999999999997,20.519999999999996 259.27,19.249999999999996 261.68999999999994,18.609999999999996 264.39,18.609999999999996 268.45,18.609999999999996 271.65,19.889999999999997 273.97999999999996,22.449999999999996 276.30999999999995,25.009999999999994 277.47999999999996,28.639999999999997 277.47999999999996,33.339999999999996L277.47999999999996,36.58 258.56999999999994,36.58C258.8299999999999,38.519999999999996 259.5999999999999,40.08 260.88999999999993,41.25 262.17999999999995,42.419999999999995 263.80999999999995,43.01 265.7799999999999,43.01 268.8299999999999,43.01 271.2199999999999,41.91 272.93999999999994,39.69L276.8399999999999,44.05C275.6499999999999,45.739999999999995 274.0399999999999,47.05 272.00999999999993,47.989999999999995 269.97999999999996,48.92999999999999 267.72999999999996,49.41 265.25999999999993,49.41z M264.35999999999996,25C262.78999999999996,25 261.50999999999993,25.529999999999998 260.53,26.599999999999998 259.54999999999995,27.669999999999998 258.91999999999996,29.189999999999998 258.65,31.169999999999998L269.67999999999995,31.169999999999998 269.67999999999995,30.540000000000003C269.63999999999993,28.770000000000003 269.15999999999997,27.410000000000004 268.24999999999994,26.440000000000005 267.3399999999999,25.480000000000004 266.03999999999996,24.990000000000006 264.34999999999997,24.990000000000006z" fill-rule="evenodd" fill="#3a6995"/>
+</g>
+<g transform="translate(156.3487 16)">
+<g transform="matrix(0 0 0 0 0 0)">
+</g>
+</g>
+<g transform="translate(404 3)">
+<path d="M3,0L23,0A3,3,0,0,1,26,3L26,23A3,3,0,0,1,23,26L3,26A3,3,0,0,1,0,23L0,3A3,3,0,0,1,3,0z" fill-rule="evenodd" fill="#f7f7f7"/>
+<g transform="translate(3 3)">
+<g transform="translate(0 0.04)">
+<g transform="matrix(1 0 0 1 0 0)">
+<path d="M12,2.04C6.5,2.04 2,6.53 2,12.06 2,17.06 5.66,21.21 10.44,21.96L10.44,14.96 7.9,14.96 7.9,12.06 10.44,12.06 10.44,9.85C10.44,7.34 11.93,5.96 14.22,5.96 15.31,5.96 16.45,6.15 16.45,6.15L16.45,8.62 15.19,8.62C13.95,8.62,13.56,9.39,13.56,10.18L13.56,12.06 16.34,12.06 15.89,14.96 13.56,14.96 13.56,21.96A10,10,0,0,0,22,12.06C22,6.53,17.5,2.04,12,2.04z" transform="matrix(1 0 0 1 -2 -2.04)" fill-rule="evenodd" fill="#000000"/>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(39 32)">
+<text x="0 7.3333 13.3333 16 24.6667 28.6667 31.3333 37.3333 43.3333 46.6667 51.3333 57.3333 63.3333 74 77.3333 83.3333 90.6667 93.3333 97.3333 100 107.3333" y="10.6667" font-size="12" font-family="Segoe UI, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">RaiDrive Team Edition</text>
+<g transform="translate(0 14)">
+<text x="0 6.6667 12.6667 16.6667 22 24.6667 32 38.6667 42 48.6667 55.3333 62 68.6667 71.3333 78 84.6667 87.3333" y="10.6667" font-size="12" font-family="Segoe UI, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">Version 2026.10.0</text>
+</g>
+<g transform="translate(0 28)">
+<text x="0 10.6667 14 20.6667 27.3333 34 40.6667 44 53.3333 60.6667 66.6667 73.3333 80 87.3333 92.6667 98 104 111.3333 114.6667 118 124.6667 130 132.6667 136 144 146.6667 149.3333 152.6667 156.6667 159.3333 166.6667 173.3333 177.3333 182.6667 186 190 196 201.3333 207.3333 211.3333 217.3333 223.3333 230.6667" y="10.6667" font-size="12" font-family="Segoe UI, sans-serif" fill="#000000" xml:lang="en-us" xml:space="preserve">© 2025 OpenBoxLab Inc. All rights reserved.</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(0.5 30.5)">
+</g>
+<g transform="translate(0.5 30.5)">
+</g>
+<path d="M0.3333333333333333,0.3333333333333333L729,0.3333333333333333 729,625.6666666666666 0.3333333333333333,625.6666666666666z" fill-rule="evenodd" fill="none" stroke="#808080" stroke-width="0.6667" stroke-miterlimit="10"/>
+</g>
+<g id="wiki-annotations"><rect x="318.8" y="360.6" width="34.7" height="20.7" rx="3" fill="none" stroke="#ff3b30" stroke-width="2"/><circle cx="336.2" cy="350.6" r="9" fill="#ff3b30"/><text x="336.2" y="354.6" font-size="11" font-family="RaiDrive Roboto, Roboto, Segoe UI, Arial, sans-serif" font-weight="700" fill="#ffffff" text-anchor="middle" xml:space="preserve">1</text></g>
+</svg>
