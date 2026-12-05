@@ -1,3 +1,4 @@
+- ### [2026.10.49 strings in context](https://github.com/RaiDrive/RaiDrive.Translation/wiki/2026.10.49-strings-in-context)
 - ### [2026.10.0 strings in context](https://github.com/RaiDrive/RaiDrive.Translation/wiki/2026.10.0-strings-in-context)
 - ### [Explanation for some string](https://github.com/RaiDrive/Translation/wiki/Explanation-for-some-string)
 - ### [Reference document for using GitHub](https://github.com/RaiDrive/Translation/wiki/Reference-document-for-getting-started-and-editing-files-in-GitHub)
